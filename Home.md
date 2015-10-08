@@ -1,4 +1,5 @@
 Welcome to the Home-Station wiki!
+
 <**App name**>
   Home-Station
 <**Team**>
@@ -30,8 +31,40 @@ Welcome to the Home-Station wiki!
 10.What similar apps exist on the market? (at least 5 apps)
  类似的应用程序有【去哪儿】，【艺龙】，【携程】，【airbnb】，【爱旅途】，这些应用程序主要功能是找房，需要支付。
 <** product backlog **>
+           Backlog item
+  作为旅游者，我想了解当地的可借出的民宿条件。
+  作为旅游爱好者，我想在旅游目的地预定一间民宿。
+  作为借宿者，我想在入住之前和房主交流沟通，加强了解对方。
+  作为借宿的旅游者，我想分享我的住房体验。
+  作为房主，我想了解借宿者的个人情况。
+  作为房主，我想及时管理处理我的房间信息。
 
 <**Sprint Planning**>
+  My Sprint Goal
+        Number of User Stories 用户故事的数量
+	List of User Stories 用户故事列表	
+         Label each story of the Product Backlog with the Sprint 2 label
+ Tasks
+	Decompose each User Story into tasks 每个用户的故事分解成任务
+	Assign each task to a team member向团队成员分配每项任务
+	Estimate the amount of time for each task每个任务的时间估计量
+	Every student should plan for 16 hours of work minimum每个学生都应该计划16个小时的工作时间
 
-<**Scrums**>
+<**Scrums meeting**>
+1.	what did I accomplished since the last scrume?
+2.	What will I do until next scrume?
+3.	What obstacle are impeding my progess?
+
+ The first scrum meeting(2015/9/24,第三周周四)
+蒋蓉巧：1.界面的设计（Word文档）
+        2.下次meeting之前做出7个界面，上传代码到github
+       3.还没学习Android界面设计的布局，所以没能编写代码实现界面
+杜冰：
+洪艺玲：
+The second scrum meeting(2015/10/8,第五周周四)
+蒋蓉巧：1.做出7个页面，上传了代码到github
+       2.继续完善界面，协助杜冰初步完成数据库的连接和实现编写功能
+       3.界面中很多插件还不会用，所以做出的界面比较简单，知识不足
+杜冰：
+洪艺玲：
  
