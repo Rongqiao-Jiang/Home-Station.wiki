@@ -1,23 +1,29 @@
 Welcome to the Home-Station wiki!
 
-<**App name**>
+App name
   Home-Station
-<**Team**>
-  Scrum的三个角色分配：
+Team 
+•	Team members
+•	Pictures, emails and roles
+Scrum的三个角色分配：
   Team members：蒋蓉巧，杜冰，洪艺玲
   ProductOwner: 杜冰，洪艺玲
   ScrumMaster：蒋蓉巧
-<**Short description of the app **>
-  用户可以查找旅游当地爱心居民提供的房间进行预订，住房后可以分享自己的自己的体验。
-<**Idea Proposal **>
+
+Short description of the app
+•	In good English (not technical)
+•	Do not use words such as design, textboxes, screens, pages etc
+用户可以查找旅游当地爱心居民提供的房间进行预订，住房后可以分享自己的自己的体验。
+Idea Proposal
+•	Link
 1.What is the name of the app you want to develop? (Tentative name)
   Home-Station
 2.What is the app you want to develop? (Description in less than 250 words)
-  开发一款找民宿的APP，功能:登录后可通过定位功能找到附近的民宿或目标的位置的民宿情况，用户可以通过查找找到房主与房主沟通交 流，用户住房过后可以通过分享功能发表自己的住房体验，用户也可以设置自己的个人信息。
+    开发一款找民宿的APP，功能:登录后可通过定位功能找到附近的民宿或目标的位置的民宿情况，用户可以通过查找找到房主与房主沟通交 流，用户住房过后可以通过分享功能发表自己的住房体验，用户也可以设置自己的个人信息。
 3.What is your 140-character pitch for this app?
 
 4.What is/are the problem/s you want to solve?
-  资金有限的旅行爱好者该如何找到免费的住处。
+    资金有限的旅行爱好者该如何找到免费的住处。
 5.Who are the users you are targeting?
   旅行爱好者。
 6.How will this app solve the tackled problem/s? Please provide a vision statement.
@@ -30,16 +36,29 @@ Welcome to the Home-Station wiki!
  
 10.What similar apps exist on the market? (at least 5 apps)
  类似的应用程序有【去哪儿】，【艺龙】，【携程】，【airbnb】，【爱旅途】，这些应用程序主要功能是找房，需要支付。
-<** product backlog **>
-           Backlog item
-  作为旅游者，我想了解当地的可借出的民宿条件。
+
+Product Backlog
+•	Link to the issues labelled by ‘Product Backlog’
+Backlog item
+ 作为旅游者，我想了解当地的可借出的民宿条件。
   作为旅游爱好者，我想在旅游目的地预定一间民宿。
   作为借宿者，我想在入住之前和房主交流沟通，加强了解对方。
   作为借宿的旅游者，我想分享我的住房体验。
   作为房主，我想了解借宿者的个人情况。
   作为房主，我想及时管理处理我的房间信息。
 
-<**Sprint Planning**>
+Architecture &Design
+•	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+Content
+•	Link to the content (questionnaire, pictures, links etc…)
+•	This may be in GitHub issues and labelled as Content
+•	We need to have access to all the content in one click!
+Scrums
+•	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+•	Sprint 1
+•	Spring 2
+•	Sprint 3
+Sprint Planning
 My Sprint Goal
   There are six ser stories.  The list of user stories as follows:
   作为旅游者，我想了解当地的可借出的民宿条件。
@@ -56,16 +75,16 @@ My Sprint Goal
   我的lable:用户可设置自己的个人信息。房主还可以通过个人信息来管理自己的房源借出情况，是未借出状态还是已借出状态，包括借出时 间
 Tasks
 Decompose each User Story into tasks 每个用户的故事分解成任务
-  作为旅游者，我想了解当地的可借出的民宿条件。task：房主用户在个人设置《我的房源》中填写房间的信息，任务是连接数据库实现信息的填写，图片的上传。
-  作为旅游爱好者，我想在旅游目的地预定一间民宿。task：连网定位功能，实现搜索。
-  作为借宿者，我想在入住之前和房主交流沟通，加强了解对方。task：好友之间信息聊天，要实现数据库的连接，信息的编写可实现发送。
-  作为借宿的旅游者，我想分享我的住房体验。task：发文发图，也是涉及到数据库，连网。
+         作为旅游者，我想了解当地的可借出的民宿条件。task：房主用户在个人设置《我的房源》中填写房间的信息，任务是连接数据库实现信息的填写，图片的上传。
+       作为旅游爱好者，我想在旅游目的地预定一间民宿。task：连网定位功能，实现搜索。
+      作为借宿者，我想在入住之前和房主交流沟通，加强了解对方。task：好友之间信息聊天，要实现数据库的连接，信息的编写可实现发送。
+作为借宿的旅游者，我想分享我的住房体验。task：发文发图，也是涉及到数据库，连网。
   作为房主，我想了解借宿者的个人情况。task：信息填写，用数据库来实现。
   作为房主，我想及时管理处理我的房间信息。task：信息填写，用数据库来实现。
 Assign each task to a team member向团队成员分配每项任务
  蒋蓉巧：做出全部界面，初步有10个界面。
-  杜冰：数据库的连接，做出各种表来提供给信息的填写。
- 洪艺玲：做出连网功能，可定位搜索，发表文章。
+      杜冰：数据库的连接，做出各种表来提供给信息的填写。
+     洪艺玲：做出连网功能，可定位搜索，发表文章。
 Estimate the amount of time for each task每个任务的时间估计量
  界面：2周
  数据库：4周
@@ -73,28 +92,40 @@ Estimate the amount of time for each task每个任务的时间估计量
 Plan for work minimum 计划工作时间
 蒋蓉巧：一周时间内设计出界面和学习Android开发的界面布局的各种方法，第二周要开始写代码实现，测试做出来的初步按APP。
 
+…
 
-<**Scrums meeting**>
-1.	what did I accomplished since the last scrume?
-2.	What will I do until next scrume?
-3.	What obstacle are impeding my progess?
+Demo & Retrospectives
+•	Organized in inverse chronological order 
+•	Demo & Retrospectives 3
+•	Demo & Retrospectives 2
+•	Demo & Retrospectives 1
+•	…
+Testing
+•	Link to bug reports organized by sprint
+o	Sprint 1
+o	Sprint 2
+o	Sprint 2
+o	…
+•	Reports on testing
+Process description
+•	Reflection on the process used during the project (to be done at the end of the semester)
+Communications
+•	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
+Calendar 
+•	Link
+Tools
+•	List of tools for the project organized by Project Management, Technical and Communications tools
+•	List all the tools
 
- The first scrum meeting(2015/9/24,第三周周四)
-蒋蓉巧：1.界面的设计（Word文档）
-        2.下次meeting之前做出7个界面，上传代码到github
-       3.还没学习Android界面设计的布局，所以没能编写代码实现界面
-杜冰：
-洪艺玲：
-1.这个星期我通过网络和有关书目查阅了很多成功开发的APP源代码，尤其是类似酒店订房的APP，包括它们界面的设计，切换，功   能，并且开始了用户登录页面的编码。
-2．下一周主要任务是编码实现界面的部分功能，包括图片的上传等等。
-3.因为个人知识与能力有限，很多源代码都看不懂，看得越多越乱，而且电脑运行十分迟缓，导致效率很低。编码好了登录界面，却莫名因为电脑问题打不开eclipse。
-The second scrum meeting(2015/10/8,第五周周四)
-蒋蓉巧：1.做出7个页面，上传了代码到github
-       2.继续完善界面，协助杜冰初步完成数据库的连接和实现编写功能，学习github的共享和邀请组员。
-       3.界面中很多插件还不会用，所以做出的界面比较简单，知识不足
-杜冰：
-洪艺玲：1.这星期我通过查找资料编辑上传图片的代码。
-       2.下一周的主要任务是完成数据库的建立与连接。
-       3.因为国庆期间有朋友和亲戚来广州，所以基本没什么时间花在代码上面，导致进度停滞不前，下一星期会抓紧时间。
+NB: 
+•	The organization of the wiki is important
+•	The English is important
+•	The form is important. It must be easy for the reader to go through all the material
+•	Create pages if necessary to make the documentation easier to read
+•	Please do not use long urls. Use short urls
+•	The organization of the wiki can be changed but all the components must be available
+•	The size of the images on the wiki must be adapted
+
+
 
  
