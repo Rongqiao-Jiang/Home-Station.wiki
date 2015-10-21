@@ -86,13 +86,26 @@ Assign each task to a team member向团队成员分配每项任务
       杜冰：数据库的连接，做出各种表来提供给信息的填写。
      洪艺玲：做出连网功能，可定位搜索，发表文章。
 Estimate the amount of time for each task每个任务的时间估计量
- 界面：2周
- 数据库：4周
- 连网：2周
+ 界面：7周
+ 数据库：8周
+ 连网：7周
 Plan for work minimum 计划工作时间
 蒋蓉巧：一周时间内设计出界面和学习Android开发的界面布局的各种方法，第二周要开始写代码实现，测试做出来的初步按APP。
 
 …
+Scrum meetings
+1.	what did I accomplished since the last scrume?
+2.	What will I do until next scrume?
+3.	What obstacle are impeding my progess?
+第一次scrum meeting（9月17）第二周
+蒋蓉巧：1. 上周做了需求分析，界面设计。
+           2. 编写代码做出七个界面和实现界面之间的切换。
+   
+第二次scrum meeting（10月8）第五周
+蒋蓉巧：1.做出了七个界面，并且能够互相切换。
+          2.继续完善界面，还要作出四个界面，给各种控件添加图片，还要实现拍照功能。
+  3. 一些控件不会用，导致作出来的界面不好看。
+
 
 Demo & Retrospectives
 •	Organized in inverse chronological order 
