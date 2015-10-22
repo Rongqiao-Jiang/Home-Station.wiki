@@ -1,6 +1,7 @@
 
 1.What is the name of the app you want to develop? (Tentative name) Home-Station  
-2.What is the app you want to develop? (Description in less than 250 words) 开发一款找民宿的APP，功能:登录后可通过定位功能找到附近的民宿或目标的位置的民宿情况，用户可以通过查找找到房主与房主沟通交 流，用户住房过后可以通过分享功能发表自己的住房体验，用户也可以设置自己的个人信息。  
+2.What is the app you want to develop? (Description in less than 250 words)  
+开发一款找民宿的APP，功能:登录后可通过定位功能找到附近的民宿或目标的位置的民宿情况，用户可以通过查找找到房主与房主沟通交 流，用户住房过后可以通过分享功能发表自己的住房体验，用户也可以设置自己的个人信息。  
 3.What is your 140-character pitch for this app?  
 
 
