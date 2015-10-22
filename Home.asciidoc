@@ -1,7 +1,7 @@
 # Welcome to the Home-Station wiki!
 
-## App name Home-Station
-Team 
+## App name: Home-Station
+## Team 
 •	Team members
 •	Pictures, emails and roles
 Scrum的三个角色分配：
