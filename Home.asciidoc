@@ -13,7 +13,7 @@ Short description of the app
 •	In good English (not technical)
 •	Do not use words such as design, textboxes, screens, pages etc
 用户可以查找旅游当地爱心居民提供的房间进行预订，住房后可以分享自己的自己的体验。
-Idea Proposal
+##Idea Proposal
 •	Link
 1.What is the name of the app you want to develop? (Tentative name)
   Home-Station
