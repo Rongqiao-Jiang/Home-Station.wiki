@@ -1,6 +1,6 @@
 # Welcome to the Home-Station wiki!
 
-# App name Home-Station
+## App name Home-Station
 Team 
 •	Team members
 •	Pictures, emails and roles
