@@ -6,12 +6,9 @@ Team members
 Pictures, emails and roles  
 Scrum的三个角色分配：  
 Team members：蒋蓉巧，杜冰，洪艺玲  
- ProductOwner: 杜冰，洪艺玲
-  ScrumMaster：蒋蓉巧
-
-Short description of the app
-•	In good English (not technical)
-•	Do not use words such as design, textboxes, screens, pages etc
+ProductOwner: 杜冰，洪艺玲
+ScrumMaster：蒋蓉巧  
+## Short description of the app  
 用户可以查找旅游当地爱心居民提供的房间进行预订，住房后可以分享自己的自己的体验。
 ## Idea Proposal
 •	Link
