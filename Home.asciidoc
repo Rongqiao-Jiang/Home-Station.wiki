@@ -4,8 +4,7 @@
 
 ## Team  
 Team members  
-Pictures, emails and roles  
-Scrum的三个角色分配：  
+ 
 Team members：蒋蓉巧，杜冰，洪艺玲  
 ProductOwner: 杜冰，洪艺玲
 ScrumMaster：蒋蓉巧  
