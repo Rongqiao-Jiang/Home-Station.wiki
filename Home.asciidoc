@@ -11,7 +11,7 @@ ScrumMaster：蒋蓉巧
 用户可以查找旅游当地爱心居民提供的房间进行预订，住房后可以分享自己的自己的体验。
 
 ## Idea Proposal
-https://github.com/Rongqiao-Jiang/Home-Station.wiki.git  
+http://yun.baidu.com/share/link?shareid=3960568991&uk=1245470059
 
 ## Product Backlog
  1.作为借宿者，我想了解当地的可借出的民宿条件。
@@ -28,7 +28,7 @@ https://github.com/Rongqiao-Jiang/Home-Station.wiki.git
   任务七：房主用户在个人设置《我的房源》中填写房间的信息
 
 ## Architecture &Design
-•	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+链接:http://yun.baidu.com/s/1jGLFgUU
 
 ## Content
 •	Link to the content (questionnaire, pictures, links etc…)
