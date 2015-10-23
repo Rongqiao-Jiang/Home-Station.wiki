@@ -31,24 +31,22 @@ http://yun.baidu.com/share/link?shareid=3960568991&uk=1245470059
 http://yun.baidu.com/share/link?shareid=3990337909&uk=1245470059
 
 ## Content
-•	Link to the content (questionnaire, pictures, links etc…)
-•	This may be in GitHub issues and labelled as Content
-•	We need to have access to all the content in one click!
-
-## Scrums
-•	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
-•	Sprint 1
-•	Spring 2
-•	Sprint 3
+http://pan.baidu.com/s/1mgInsy0
 
 ## Sprint Planning and Tasks
   任务一：借宿者登录进入首页，首页上列举着各种民宿的图文介绍信息,用户可了解当地的可借出的民宿的地址，房东联系方式。
+(需要做出登录，注册，首页三个界面，实现数据库写入地址、联系方式，图片的插入）
   任务二：可在搜索界面上输入房主的联系方式，或者房源地址，
+（需要做出搜索一个界面，连接数据库输入信息）
   任务三：可通过定位搜索。
   任务四：在信息界面上可以输入房主的联系方式查找房主，进入聊天界面，直接和房主进行预订。
+（需要做出聊天界面一个，还有数据库输入联系方式）
   任务五：实现拍照功能分享图片。
+（需要做出一个分享界面，代码实现拍照功能）
   任务六：个人设置中可填写个人信息包括联系方式，住址。
+（需要做出一个个人设置的界面，连接数据库实现填写信息）
   任务七：房主用户在个人设置《我的房源》中填写房间的信息
+（通过数据库填写信息）
 
 ## Assign each task to a team member向团队成员分配每项任务
  蒋蓉巧：负责做出全部界面
