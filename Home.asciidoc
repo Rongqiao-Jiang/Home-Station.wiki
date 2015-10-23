@@ -28,8 +28,7 @@ http://yun.baidu.com/share/link?shareid=3960568991&uk=1245470059
   任务七：房主用户在个人设置《我的房源》中填写房间的信息
 
 ## Architecture &Design
-链接:http://yun.baidu.com/s/1jGLFgUU
-
+http://yun.baidu.com/share/link?shareid=3990337909&uk=1245470059
 ## Content
 •	Link to the content (questionnaire, pictures, links etc…)
 •	This may be in GitHub issues and labelled as Content
