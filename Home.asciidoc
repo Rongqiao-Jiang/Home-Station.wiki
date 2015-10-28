@@ -141,6 +141,8 @@ http://pan.baidu.com/s/1i3B7JSD
  http://pan.baidu.com/s/1pJsyJHp
  http://pan.baidu.com/s/1dDFJKXV
  http://pan.baidu.com/s/1jGvqK0Q
+APP的全面测试
+http://pan.baidu.com/s/1qWkp8ZU
 
 ## Process description
  点击进入APP，进入主页面，若是新用户，首先要进行用户注册，注册名、密码不能为空，注册成功之后会有文字提醒，“恭喜你，注册成功”。
