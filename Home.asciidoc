@@ -116,10 +116,14 @@ http://pan.baidu.com/s/1mgInsy0
   1.第六周完成了任务五，做出了做出分享界面和实现拍照功能。
   2.下次meeting之前需要完成任务六七，做出个人设置界面。
   3. 一些控件不会用，导致作出来的界面不好看。
-杜冰：
+ 杜冰：
   1.大致把APP里所需要的数据库的连接弄好了。
   2.调试好，发现其所存在的错误。
   3.不怎么会使用调试。
+第六次scrum meeting（10月30）第八周
+ 蒋蓉巧
+1.完成了任务六七，做出了个人界面，根据老师的检查和建议，完善界面，让界面更美观。
+3.到今天截止，与原先所定下的任务计划相比，完成了百分之八十，有一个聊天的界面代码写了，但跳转不了，显示不出来，这个问题一直解决不了。
 
 ## Demo & Retrospectives
 •	Organized in inverse chronological order 
@@ -127,6 +131,9 @@ http://pan.baidu.com/s/1mgInsy0
 •	Demo & Retrospectives 2
 •	Demo & Retrospectives 1
 •	…
+
+## Codes Frame
+一个界面一个Activity
 
 ## Testing
 http://pan.baidu.com/s/1i3B7JSD
@@ -136,17 +143,13 @@ http://pan.baidu.com/s/1i3B7JSD
  http://pan.baidu.com/s/1jGvqK0Q
 
 ## Process description
-•	Reflection on the process used during the project (to be done at the end of the semester)
+点击进入APP，进入主页面，若是新用户，首先要进行用户注册，注册名、密码不能为空，注册成功之后会有文字提醒，“恭喜你，注册成功”。按确定键之后来到登录界面，使用注册过的用户名、密码登录，进入搜素民宿的首页面。按计划首页面应该连接数据库，可实现输入地址来搜索民宿，但做出首页面的效果是只能显示固定的信息，输入相关信息来搜索民宿这一块做得不好。点击APP底下的搜索功能图标，跳到搜索界面，点击界面中的定位搜索，调用手机内的定位功能，可以搜索附近的民宿。点击APP底下的分享功能图标，来到分享界面，点击拍照按钮，调用手机的摄像头可以实现拍照功能。点击APP底下的信息功能图标，按计划应该可以输入房主的联系方式或者姓名可以搜索房主，但是没能实现数据库的连接，只是跳转到罗列了一些用户的姓名和头像的界面，点击头像，也不能跳到聊天界面，这是界面之间的跳转问题没有解决。点击APP底下的个人功能图标，界面内有“我的房源”“设置”按钮，原本应该连接数据库来实现填写描述信息，但没能实现。对于使用的整个过程，如果使用者不是搜索当下所在地方的民宿，就无法搜索到房源，使用者不能通过信息搜索的功能来找到民宿，搜索功能欠缺，不好用。
 
 ## Communications
-•	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
-
-## Calendar 
-•	Link
+面对面讨论解决问题，微信讨论，邮箱传文件文档图片。
 
 ## Tools
-•	List of tools for the project organized by Project Management, Technical and Communications tools
-•	List all the tools
+eclipse，github,毕博平台，百度，手机
 
 ## NB: 
 •	The organization of the wiki is important
